@@ -4,6 +4,9 @@
 [![Playable in browser](https://img.shields.io/badge/play-static%20HTML5-7fd8c9.svg)](game/index.html)
 [![No build step](https://img.shields.io/badge/build-none-ffc46b.svg)](#run-it)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-fishing%20game-b4656f.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/kavi-moye/moonlit-creel-fishing/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/kavi-moye/moonlit-creel-fishing/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A dusk fishing game in one static page. You fish from a lantern dock on a
 quiet lake: aim with the mouse, charge the cast, read the bobber's nibbles,
